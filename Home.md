@@ -3,7 +3,7 @@ Esta es nuestra wiki, en ella explicaremos la consistencia y desarrollo general 
 
 ***
 
-1. **¿Qué es "cafranpa"?**
+1. ### **¿Qué es "cafranpa"?**
 
 'cafranpa' es el nombre que decidimos poner a nuestro grupo para realizar el trabajo de informática. Denominado de esta manera por ser un anagrama de nuestros nombres. El grupo 'cafranpa' esta compuesto por
   * Francisco Delgado López(fdelgadol)
@@ -12,7 +12,7 @@ Esta es nuestra wiki, en ella explicaremos la consistencia y desarrollo general 
 
 Somos 3 alumnos de la ETSIDI que han decidido crear este programa que descubrireis a continuacion...
 ***
-2. **¿Qué es el _PROCRASTINADOR 3000_?** 
+2. ### **¿Qué es el _PROCRASTINADOR 3000_?** 
 
 '_Procrastinador 3000_' es el nombre que le hemos puesto a nuestro trabajo. 
 Como su nombre indica, se trata de un programa de multifunciones cuyo objetivo es el de "distraer" o ayudar a que el jugador emplee su tiempo libre en un juego divertido y didáctico.
