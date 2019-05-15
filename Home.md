@@ -18,8 +18,9 @@ Como su nombre indica, se trata de un programa de multifunciones cuyo objetivo e
 
 La idea principal de este programa era hacer un procrastinador similar al que hemos realizado, pero con menos(y diferentes) juegos, pero como ya explicamos en el [README.md](https://github.com/aigora/twE105-cafranpa/blob/master/README.md#el-procrastinador-3000), esta idea que tuvimos en su día iba a ir variando conforme dieramos mas temario en clase..., y así ha ocurrido! _Procrastinador 3000_ se compone actualmente de 7 juegos distintos que tienen como objetivo, entretener, enseñar y divertir.
 
-Las siguientes imágenes muestran la evolución (no solo estética, sino también de composición)del diagrama de flujo del programa.
+Podéis comparar el [Diagrama de flujo inicial](), con el [Diagrama de flujo actual y definitivo]()
 
+![](file:///C:/Users/cbest/Documents/GitHub/twE105-cafranpa/Diagrama%20de%20flujo.pdf)
 
 
 El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación 
