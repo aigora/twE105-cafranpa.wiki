@@ -1,5 +1,8 @@
 # ¡¡Bienvenidos a la wiki del 'PROCRASTINATOR 3000' by cafranpa!!
 Esta es nuestra wiki, en ella explicaremos la consistencia y desarrollo general de nuestro trabajo y de cada una de sus partes, así como la evolución de nuestros objetivos en el. Para ello, nos ayudaremos tanto de imagenes y comentarios de codigo, como de videos de trazas de ejecucion, con el fin de que todos podamos jugar y pasarlo bien.
+
+***
+
 1. **¿Qué es "cafranpa"?**
 
 'cafranpa' es el nombre que decidimos poner a nuestro grupo para realizar el trabajo de informática. El nombre es el resultado de unir algunas silabas de nuestros nombres en una sola palabra. El grupo 'cafranpa' esta compuesto por
@@ -14,4 +17,4 @@ Como su nombre indica, se trata de un programa de multifunciones cuyo objetivo e
 
 El programa comienza preguntando Los juegos disponibles 
 
-3. ****
+3. 
