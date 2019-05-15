@@ -5,7 +5,7 @@ Esta es nuestra wiki, en ella explicaremos la consistencia y desarrollo general 
 
 1. **¿Qué es "cafranpa"?**
 
-'cafranpa' es el nombre que decidimos poner a nuestro grupo para realizar el trabajo de informática. El nombre es un anagrama de nuestros nombres. El grupo 'cafranpa' esta compuesto por
+'cafranpa' es el nombre que decidimos poner a nuestro grupo para realizar el trabajo de informática. Denominado de esta manera por ser un anagrama de nuestros nombres. El grupo 'cafranpa' esta compuesto por
   * Francisco Delgado López(fdelgadol)
   * Candela Estévez Romero(cbestevez)
   * Pablo Blázquez Gervas(pabloblazquezgervas)
