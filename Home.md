@@ -16,7 +16,7 @@ Somos 3 alumnos de la ETSIDI que han decidido crear este programa que descubrire
 '_Procrastinador 3000_' es el nombre que le hemos puesto a nuestro trabajo. 
 Como su nombre indica, se trata de un programa de multifunciones cuyo objetivo es el de "distraer" o ayudar a que el jugador emplee su tiempo libre en un juego divertido y didáctico.
 
-La idea principal de este programa era hacer un procrastinador similar al que hemos realizado, pero con menos(y diferentes)juegos, pero como ya explicamos en el [README.md](https://github.com/aigora/twE105-cafranpa/blob/master/README.md#el-procrastinador-3000), esta idea que tuvimos en su dia iba a ir variando conforme dieramos mas temario en clase..., y así ha ocurrido! _Procrastinador 3000_ se compone actualmente de 7 juegos distintos que tienen como objetivo, entretener, enseñar y divertir.
+La idea principal de este programa era hacer un procrastinador similar al que hemos realizado, pero con menos(y diferentes) juegos, pero como ya explicamos en el [README.md](https://github.com/aigora/twE105-cafranpa/blob/master/README.md#el-procrastinador-3000), esta idea que tuvimos en su día iba a ir variando conforme dieramos mas temario en clase..., y así ha ocurrido! _Procrastinador 3000_ se compone actualmente de 7 juegos distintos que tienen como objetivo, entretener, enseñar y divertir.
 
 Las siguientes imágenes muestran la evolución (no solo estética, sino también de composición)del diagrama de flujo del programa.
 
