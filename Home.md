@@ -48,7 +48,7 @@ Como sabéis, el diagrama de flujo explica gráficamente como funciona el progra
 
 Como todo programa multifunciones o de juegos variados, el _Procrastinator 3000_ esta formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.
 
-Primero de todo, el programa precisa los datos de un usuario(que sera el jugador del juego), para que estos sean almacenados, consta de una estructura(lin. 9-89 [ProcastLyb.c]())
+Primero de todo, el programa precisa los datos de un usuario(que sera el jugador del juego), para que estos sean almacenados, consta de una estructura(lin. 9-89 [ProcastLyb.c](https://github.com/aigora/twE105-cafranpa/blob/master/procastLyb.c))
 
 ```
 int ingreso(usuario *iz)
