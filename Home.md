@@ -172,7 +172,7 @@ _Hunde la flota_ es una variación del programa tradicional de papel y boli de h
 
 La función del siguiente bloque de código es colocar los 'barcos', representados por letras según el tipo('destructor' o 'submarino').
 
-![](![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaFlota2.PNG))
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaFlota2.PNG)
 
 ```
 printf("\n\nPor favor, escoge una coordenada desde la que poner tu barco, y una direccion con las teclas 'wasd'.\n");
@@ -191,6 +191,14 @@ Los barcos se colocan en la posición que escoja el usuario(la fila y columna co
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaFlota3.PNG)
 
+Al igual que pasaba con el programa combate, _hunde la flota_ es un 'combate' dos a dos en el que el usuario juega en contra del ordenador, esto quiere decir, que el ordenador también dispondrá de barcos, pero dado que es una máquina, estos serán generados aleatoriamente. Así lo muestran las líneas de código descritas a continuación:
+
+```
+{
+x= rand() % 8 + 0;
+y= rand() % 8 + 0;
+}
+```
 
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
