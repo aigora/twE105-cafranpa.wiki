@@ -63,7 +63,6 @@ Con ella, el jugador puede sobrescribir un nuevo 'usuario' y poner ahí su nombr
 
 Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(encontraréis los pasos a seguir en el juego en el punto nº.4 de la wiki), dado que el jugador escogerá entre uno de los 7 programas disponibles, hablaremos del código empleado en cada uno de estos a continuación.
 
-
   * ##### **Bola del ocho**
 
 _Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado nº.5 de la wiki).
@@ -72,6 +71,16 @@ Para más detalle, dejamos la siguiente captura de pantalla de la salida por con
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/Captura2.PNG)
 
+Para conseguir que las preguntas sean seleccionadas de forma aleatoria, nos hemos servido del código siguiente:
+
+```
+i=rand()%20+0;
+```
+
+Este código forma parte de una función, por tanto para comprenderlo a la perfección, os recomendamos echar un vistazo al apartado nº.6 de la wiki, donde vienen explicadas con más detenimiento.
+
+  * ##### **Combate**
+
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
 
@@ -79,3 +88,10 @@ A pesar de la sencillez del programa, creemos necesaria una guía para que todo 
 
 El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación, 
 
+
+
+
+***
+5. ### **Ficheros implementados en el programa** 
+
+(bola del ocho, recetario, questionary.)
