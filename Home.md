@@ -40,11 +40,23 @@ Diagrama de flujo inicial.
 Diagrama de flujo actual y definitivo.
 
 
-Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección.
+Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado nº4. de esta wiki.
 
 ***
 
-3. ### **¿Guía para el uso de _PROCRASTINADOR 3000_?** 
+3. ### **Programas que conforman el _PROCRASTINADOR 3000_** 
 
-El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación 
+Como todo programa multifunciones o de juegos variados, el _Procrastinator 3000_ esta formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.
+
+Primero de todo, el programa precisa de un usuario(que sera el jugador del juego), para que este sea almacenado, consta de una estructura llamada 'string'
+
+  * Bola del ocho
+
+
+
+4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
+
+A pesar de la sencillez del programa, creemos necesaria una guía para que todo usuario jugador pueda disfrutar del juego desde el minuto 0.
+
+El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación, 
 
