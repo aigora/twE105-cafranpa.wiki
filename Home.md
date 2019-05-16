@@ -22,7 +22,7 @@ La idea principal de este programa era hacer un procrastinador similar al que he
 
 Podéis comparar el [Diagrama de flujo inicial](), con el Diagrama de flujo actual y definitivo
 
-
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/Diagrama%20de%20flujo.wiki.jpg)
 
 El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación 
 
