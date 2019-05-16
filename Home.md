@@ -131,9 +131,38 @@ break;
 
 Este bloque de código explica brevemente como funciona una parte del programa: nos deja ver como con un 'switch-case', el programa se encargará de evaluar 'n' y se ejecutará una acción u otra(en este caso se observa la variación en los 'puntos de vida' y los 'puntos de daño').
 
-A continuación, visualizaréis el comienzo del programa '_combate_', programa que aprenderéis fácilmente a usar siguiendo la guía.(apartado nº.4)
+A continuación, visualizaréis el comienzo del programa '_combate_', programa que aprenderéis fácilmente a usar siguiendo la guía de usuario(apartado nº.4).
 
-https://github.com/aigora/twE105-cafranpa/blob/master/images/Captura3.PNG
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/Captura3.PNG)
+
+  * ##### **Cuñado**
+
+El programa pide al usuario que elija ente adivinanzas o chistes malos.
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaCu%C3%B1adoPresentacion.PNG)
+
+De elegir chistes, _cuñado_ enseñará al jugador la lista de los chistes posibles para escoger. De elegir adivinanzas, dará una serie de oportunidades para responder correctamente, o perder.
+
+```
+pf=fopen("chistes.txt","r");
+if(pf==NULL)
+```
+
+```
+if (f!=2)
+ {
+   printf("Has escogido los Chistes! Aqui estan todos\n");
+   sleep(3);
+   pf=fopen("chistes.txt","r");
+   if(pf==NULL)
+   ...}
+```
+
+Con estas líneas de código esperamos que se entienda mejor la ejecución que sigue el programa.
+
+  * ##### **Hunde la Flota**
+
+
 
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
