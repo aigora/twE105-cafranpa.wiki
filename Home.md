@@ -144,6 +144,12 @@ El programa pide al usuario que elija ente adivinanzas o chistes malos.
 De elegir chistes, _cuñado_ enseñará al jugador la lista de los chistes posibles para escoger. De elegir adivinanzas, dará una serie de oportunidades para responder correctamente, o perder.
 
 ```
+printf ("\nBienvenido al programa cunhado. Por favor, escribe lo que prefieras:\n1)Chiste\n2)Adivinanza\n");
+scanf ("%i", &f);
+while (f!=1&&f!=2)
+```
+
+```
 pf=fopen("chistes.txt","r");
 if(pf==NULL)
 ```
@@ -162,6 +168,28 @@ Con estas líneas de código esperamos que se entienda mejor la ejecución que s
 
   * ##### **Hunde la Flota**
 
+_Hunde la flota_ es una variación del programa tradicional de papel y boli de hundir los barquitos del oponente, ahora versión ordenador!!
+
+La función del siguiente bloque de código es colocar los 'barcos', representados por letras según el tipo('destructor' o 'submarino').
+
+![](![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaFlota2.PNG))
+
+```
+printf("\n\nPor favor, escoge una coordenada desde la que poner tu barco, y una direccion con las teclas 'wasd'.\n");
+printf("\nDime un numero x (1-9):\n");
+do
+scanf("%i", &x);
+while((x<1)||(x>9));
+printf("\nAhora dime un numero y (1-9):\n");
+do
+scanf("%i", &y);
+while((y<1)||(y>9));
+x=x-1;
+y=y-1;
+```
+Los barcos se colocan en la posición que escoja el usuario(la fila y columna correspondiente al numero introducido por teclado).
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaFlota3.PNG)
 
 
 ***
