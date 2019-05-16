@@ -48,12 +48,22 @@ Como sabéis, el diagrama de flujo explica gráficamente como funciona el progra
 
 Como todo programa multifunciones o de juegos variados, el _Procrastinator 3000_ esta formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.
 
-Primero de todo, el programa precisa de un usuario(que sera el jugador del juego), para que este sea almacenado, consta de una estructura llamada 'string'
+Primero de todo, el programa precisa los datos de un usuario(que sera el jugador del juego), para que estos sean almacenados, consta de una estructura(lin. 9-89 [ProcastLyb.c]())
 
-  * Bola del ocho
+```
+int ingreso(usuario *iz)
+{
+	FILE *p; usuario usuario[4];
+	int i,j;char aux[20], res;
+	p=fopen("usuarios.txt","r");
+```
+A
 
+  * ##### **Bola del ocho**
 
+  
 
+***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
 
 A pesar de la sencillez del programa, creemos necesaria una guía para que todo usuario jugador pueda disfrutar del juego desde el minuto 0.
