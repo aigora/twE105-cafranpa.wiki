@@ -40,7 +40,7 @@ Diagrama de flujo inicial.
 Diagrama de flujo actual y definitivo.
 
 
-Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado nº4. de esta wiki.
+Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado nº.4 de esta wiki.
 
 ***
 
@@ -61,13 +61,16 @@ Con ella, el jugador puede sobrescribir un nuevo 'usuario' y poner ahí su nombr
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/pantallaPrincipalCafranpa.PNG)
 
-A continuación hablaremos del código empleado  en cada uno de los programas.
+Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(encontraréis los pasos a seguir en el juego en el punto nº.4 de la wiki), dado que el jugador escogerá entre uno de los 7 programas disponibles, hablaremos del código empleado en cada uno de estos a continuación.
 
 
   * ##### **Bola del ocho**
 
-dd
+_Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado nº.5 de la wiki).
 
+Para más detalle, dejamos la siguiente captura de pantalla de la salida por consola de _Bola del 8cho_.
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/Captura2.PNG)
 
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
