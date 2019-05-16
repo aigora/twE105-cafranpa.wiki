@@ -19,17 +19,17 @@ Como este indica, se trata de un programa(bot) de multifunciones cuyo objetivo e
 
 La idea principal de este programa era hacer un procrastinador similar al que hemos realizado, pero con menos(y diferentes) juegos, pero como ya explicamos en el [README.md](https://github.com/aigora/twE105-cafranpa/blob/master/README.md#el-procrastinador-3000), esta idea que tuvimos en su día iba a ir variando conforme dieramos mas temario en clase..., y así ha ocurrido! _Procrastinador 3000_ se compone actualmente de 7 juegos distintos que tienen como objetivo, entretener, enseñar y divertir.
 
-Aunque lo descubrireis mas adelante, cuando empeceis a jugar, os adelantamos ya que los juegos que lo conforman son 
+Aunque lo descubrireis mas adelante, cuando empeceis a jugar, os adelantamos ya que los juegos que lo conforman son los siguientes:
 
-* Bola del ocho
-*Combate
-*Cuñado
-*Flota
-*Questionary
-*Recetario
-*Busqueda del tesoro
+  * Bola del ocho
+  * Combate
+  * Cuñado
+  * Flota
+  * Questionary
+  * Recetario
+  * Busqueda del tesoro
 
-Podéis comparar el Diagrama de flujo inicial, con el Diagrama de flujo actual y definitivo.
+Podéis comparar el Diagrama de flujo inicial, con el Diagrama de flujo final.
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/diagrama%20de%20flujo(antiguo).wiki.jpg)
 
@@ -40,8 +40,11 @@ Diagrama de flujo inicial.
 Diagrama de flujo actual y definitivo.
 
 
-El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación 
+Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección.
 
 ***
 
-3. 
+3. ### **¿Guía para el uso de _PROCRASTINADOR 3000_?** 
+
+El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación 
+
