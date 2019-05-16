@@ -19,7 +19,7 @@ Como este indica, se trata de un programa(bot) de multifunciones cuyo objetivo e
 
 La idea principal de este programa era hacer un procrastinador similar al que hemos realizado, pero con menos(y diferentes) juegos, pero como ya explicamos en el [README.md](https://github.com/aigora/twE105-cafranpa/blob/master/README.md#el-procrastinador-3000), esta idea que tuvimos en su día iba a ir variando conforme dieramos mas temario en clase..., y así ha ocurrido! _Procrastinador 3000_ se compone actualmente de 7 juegos distintos que tienen como objetivo, entretener, enseñar y divertir.
 
-Aunque lo descubrireis mas adelante, cuando empeceis a jugar, os adelantamos ya que los juegos que lo conforman son los siguientes:
+Aunque lo descubriréis mas adelante, cuando empecéis a jugar, os adelantamos ya que los juegos que lo conforman son los siguientes:
 
   * Bola del ocho
   * Combate
@@ -27,7 +27,7 @@ Aunque lo descubrireis mas adelante, cuando empeceis a jugar, os adelantamos ya 
   * Flota
   * Questionary
   * Recetario
-  * Busqueda del tesoro
+  * Búsqueda del tesoro
 
 Podéis comparar el Diagrama de flujo inicial, con el Diagrama de flujo final.
 
@@ -57,7 +57,11 @@ int ingreso(usuario *iz)
 	int i,j;char aux[20], res;
 	p=fopen("usuarios.txt","r");
 ```
-A
+Con ella, el jugador puede sobrescribir un nuevo 'usuario' y poner ahí su nombre(observaréis que hay 3 usuarios ya creados con nuestros nombres y uno completamente nuevo, podéis sobrescribir cualquiera sin ningún problema).
+
+
+A continuación hablaremos del código empleado  en cada uno de los programas.
+
 
   * ##### **Bola del ocho**
 
