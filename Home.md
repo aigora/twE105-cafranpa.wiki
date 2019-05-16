@@ -46,7 +46,7 @@ Como sabéis, el diagrama de flujo explica gráficamente como funciona el progra
 
 3. ### **Programas que conforman el _PROCRASTINADOR 3000_** 
 
-Como todo programa multifunciones o de juegos variados, el _Procrastinator 3000_ esta formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.
+Como todo programa multifunciones o de juegos variados, el _Procrastinador 3000_ está formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.(Además el programa cuenta con comentarios en el propio código, para que sirvan de aclaración a la hora de revisar el código programado)
 
 Primero de todo, el programa precisa los datos de un usuario(que sera el jugador del juego), para que estos sean almacenados, consta de una estructura(lin. 9-89 [ProcastLyb.c](https://github.com/aigora/twE105-cafranpa/blob/master/procastLyb.c))
 
@@ -74,12 +74,66 @@ Para más detalle, dejamos la siguiente captura de pantalla de la salida por con
 Para conseguir que las preguntas sean seleccionadas de forma aleatoria, nos hemos servido del código siguiente:
 
 ```
+int i;
 i=rand()%20+0;
+printf("%s\n",res[i].string);
 ```
 
 Este código forma parte de una función, por tanto para comprenderlo a la perfección, os recomendamos echar un vistazo al apartado nº.6 de la wiki, donde vienen explicadas con más detenimiento.
 
   * ##### **Combate**
+
+El 2º juego interactivo del procrastinador tiene como objetivo entretener al jugador y hacerlo partícipe de una 'lucha' dos a dos, con la participación del propio ordenador como oponente del jugador, convirtiéndola de esta manera, en una lucha algo más compleja y dinámica.
+
+```
+int yo, el, defensayo, defensael;
+int danho1, danho2, espada, garras, pocion=3, n, curas, w;
+char s;
+```
+Estas son las variables empleadas en el _combate_, como veréis, los nombres de algunas hacen referencia al jugador(ej: defensayo), y otras al enemigo, el ordenador(ej: defensael). En cambio, otras se refieren a los tipos de 'ataque' que pueden llevar a cabo ambos 'combatientes'.
+
+```
+espada=golpe(espada, 8);
+garras=golpe(garras, 5);
+danho1=danhoyo(danho1, 5);
+danho2=danhoel(danho2, 3);
+curas=pcn(curas);
+defensayo=15;
+defensael=18;
+```
+En estas líneas de código se refleja el valor inicial que se le da a cada variable, es decir el valor de 'daño' que produce cada tipo de 'ataque' al oponente.(las funciones de las que se ayudan están explicadas en el apartado nº.6 de la wiki).
+
+```
+scanf("%i", &n);
+```
+
+```
+while(n<1||n>4);
+switch (n)
+{
+//Ataque
+ case 1:
+  if((espada<defensael)&&(espada-8!=20))
+  printf("Intentas atacar, pero no le das porque has sacado un %i\n ", espada);
+  else if(espada-8==20)
+  {
+   danho1=danho1*2;
+   printf("Golpe critico! Le has quitado %i puntos de vida\n", danho1);
+   el-=danho1;
+  }
+  else
+  {
+printf("Le has dado con un %i, le has hecho %i puntos de danho\n",espada, danho1);	
+el-=danho1;
+}
+break;
+```
+
+Este bloque de código explica brevemente como funciona una parte del programa: nos deja ver como con un 'switch-case', el programa se encargará de evaluar 'n' y se ejecutará una acción u otra(en este caso se observa la variación en los 'puntos de vida' y los 'puntos de daño').
+
+A continuación, visualizaréis el comienzo del programa '_combate_', programa que aprenderéis fácilmente a usar siguiendo la guía.(apartado nº.4)
+
+https://github.com/aigora/twE105-cafranpa/blob/master/images/Captura3.PNG
 
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
@@ -95,3 +149,16 @@ El programa comienza preguntando el nombre de usuario con el cual el jugador des
 5. ### **Ficheros implementados en el programa** 
 
 (bola del ocho, recetario, questionary.)
+
+
+
+
+
+***
+6. ### **Funciones implementadas en el programa** 
+
+
+
+
+***
+
