@@ -1,4 +1,4 @@
-# ¡¡Bienvenidos a la wiki del 'PROCRASTINATOR 3000' by cafranpa!!
+# ¡¡Bienvenidos a la wiki del 'PROCRASTINADOR 3000' by cafranpa!!
 Esta es nuestra wiki, en ella explicaremos la consistencia y desarrollo general de nuestro trabajo y de cada una de sus partes, así como la evolución de nuestros objetivos en el. Para ello, nos ayudaremos tanto de imagenes y comentarios de codigo, como de videos de trazas de ejecucion, con el fin de que todos podamos jugar y pasarlo bien.
 
 ***
@@ -15,12 +15,21 @@ Somos 3 alumnos de la ETSIDI que han decidido crear este programa que descubrire
 2. ### **¿Qué es el _PROCRASTINADOR 3000_?** 
 
 '_Procrastinador 3000_' es el nombre que le hemos puesto a nuestro trabajo. 
-Como su nombre indica, se trata de un programa de multifunciones cuyo objetivo es el de "distraer" o ayudar a que el jugador emplee su tiempo libre en un juego divertido y didáctico.
+Como este indica, se trata de un programa(bot) de multifunciones cuyo objetivo es el de "distraer" o ayudar a que el jugador emplee su tiempo libre en un juego divertido y didáctico.
 
 La idea principal de este programa era hacer un procrastinador similar al que hemos realizado, pero con menos(y diferentes) juegos, pero como ya explicamos en el [README.md](https://github.com/aigora/twE105-cafranpa/blob/master/README.md#el-procrastinador-3000), esta idea que tuvimos en su día iba a ir variando conforme dieramos mas temario en clase..., y así ha ocurrido! _Procrastinador 3000_ se compone actualmente de 7 juegos distintos que tienen como objetivo, entretener, enseñar y divertir.
 
+Aunque lo descubrireis mas adelante, cuando empeceis a jugar, os adelantamos ya que los juegos que lo conforman son 
 
-Podéis comparar el Diagrama de flujo inicial, con el Diagrama de flujo actual y definitivo
+* Bola del ocho
+*Combate
+*Cuñado
+*Flota
+*Questionary
+*Recetario
+*Busqueda del tesoro
+
+Podéis comparar el Diagrama de flujo inicial, con el Diagrama de flujo actual y definitivo.
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/diagrama%20de%20flujo(antiguo).wiki.jpg)
 
@@ -29,6 +38,7 @@ Diagrama de flujo inicial.
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/Diagrama%20de%20flujo.wiki.jpg)
 
 Diagrama de flujo actual y definitivo.
+
 
 El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación 
 
