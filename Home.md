@@ -59,13 +59,15 @@ int ingreso(usuario *iz)
 ```
 Con ella, el jugador puede sobrescribir un nuevo 'usuario' y poner ahí su nombre(observaréis que hay 3 usuarios ya creados con nuestros nombres y uno completamente nuevo, podéis sobrescribir cualquiera sin ningún problema).
 
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/pantallaPrincipalCafranpa.PNG)
 
 A continuación hablaremos del código empleado  en cada uno de los programas.
 
 
   * ##### **Bola del ocho**
 
-  
+dd
+
 
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
