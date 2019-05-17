@@ -65,7 +65,7 @@ Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(
 
   * ##### **Bola del ocho**
 
-_Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki#ficheros-implementados-en-el-programa) de la wiki).
+_Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki#ficheros-implementados-en-el-programa).
 
 Para más detalle, dejamos la siguiente captura de pantalla de la salida por consola de _Bola del 8cho_.
 
@@ -101,7 +101,7 @@ curas=pcn(curas);
 defensayo=15;
 defensael=18;
 ```
-En estas líneas de código se refleja el valor inicial que se le da a cada variable, es decir el valor de 'daño' que produce cada tipo de 'ataque' al oponente(las funciones de las que se ayudan están explicadas en el apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki/Home/_edit#funciones-implementadas-en-el-programa) de la wiki).
+En estas líneas de código se refleja el valor inicial que se le da a cada variable, es decir el valor de 'daño' que produce cada tipo de 'ataque' al oponente(las funciones de las que se ayudan están explicadas en el apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki#funciones-implementadas-en-el-programa).
 
 ```
 scanf("%i", &n);
@@ -131,7 +131,8 @@ break;
 
 Este bloque de código explica brevemente como funciona una parte del programa: nos deja ver como con un 'switch-case', el programa se encargará de evaluar 'n' y se ejecutará una acción u otra(en este caso se observa la variación en los 'puntos de vida' y los 'puntos de daño').
 
-A continuación, visualizaréis el comienzo del programa '_combate_', programa que aprenderéis fácilmente a usar siguiendo la guía de usuario(apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki/Home/_edit#funciones-implementadas-en-el-programa)).
+A continuación, visualizaréis el comienzo del programa '_combate_', programa que aprenderéis fácilmente a usar siguiendo la guía de usuario(apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000
+)).
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/Captura3.PNG)
 
