@@ -40,7 +40,7 @@ Diagrama de flujo inicial.
 Diagrama de flujo actual y definitivo.
 
 
-Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000) de esta wiki.
+Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000) de esta wiki.
 
 ***
 
@@ -65,11 +65,11 @@ Con ella, el jugador puede sobrescribir un nuevo 'usuario' y poner ahí su nombr
 
 Al lado del nombre de cada juego se encuentra un marcador que acumula el número de veces que ese usuario ha jugado al juego en cuestión.
 
-Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(encontraréis los pasos a seguir en el juego en el apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000) de la wiki), dado que el jugador escogerá entre uno de los 7 programas disponibles, hablaremos del código empleado en cada uno de estos a continuación.
+Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(encontraréis los pasos a seguir en el juego en el apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000) de la wiki), dado que el jugador escogerá entre uno de los 7 programas disponibles, hablaremos del código empleado en cada uno de estos a continuación.
 
   * ##### **Bola del ocho**
 
-_Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki#ficheros-implementados-en-el-programa).
+_Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#ficheros-implementados-en-el-programa).
 
 Para más detalle, dejamos la siguiente captura de pantalla de la salida por consola de _Bola del 8cho_.
 
@@ -83,7 +83,7 @@ i=rand()%20+0;
 printf("%s\n",res[i].string);
 ```
 
-Este código forma parte de una función, por tanto para comprenderlo a la perfección, os recomendamos echar un vistazo al apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki/Home/_edit#funciones-implementadas-en-el-programa) de la wiki, donde vienen explicadas con más detenimiento.
+Este código forma parte de una función, por tanto para comprenderlo a la perfección, os recomendamos echar un vistazo al apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki#funciones-implementadas-en-el-programa) de la wiki, donde vienen explicadas con más detenimiento.
 
   * ##### **Combate**
 
@@ -105,7 +105,7 @@ curas=pcn(curas);
 defensayo=15;
 defensael=18;
 ```
-En estas líneas de código se refleja el valor inicial que se le da a cada variable, es decir el valor de 'daño' que produce cada tipo de 'ataque' al oponente(las funciones de las que se ayudan están explicadas en el apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki#funciones-implementadas-en-el-programa).
+En estas líneas de código se refleja el valor inicial que se le da a cada variable, es decir el valor de 'daño' que produce cada tipo de 'ataque' al oponente(las funciones de las que se ayudan están explicadas en el apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki#funciones-implementadas-en-el-programa).
 
 ```
 scanf("%i", &n);
@@ -135,8 +135,7 @@ break;
 
 Este bloque de código explica brevemente como funciona una parte del programa: nos deja ver como con un 'switch-case', el programa se encargará de evaluar 'n' y se ejecutará una acción u otra(en este caso se observa la variación en los 'puntos de vida' y los 'puntos de daño').
 
-A continuación, visualizaréis el comienzo del programa '_combate_', programa que aprenderéis fácilmente a usar siguiendo la guía de usuario(apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000
-)).
+A continuación, visualizaréis el comienzo del programa '_combate_', programa que aprenderéis fácilmente a usar siguiendo la guía de usuario(apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000)).
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/Captura3.PNG)
 
@@ -318,7 +317,7 @@ u->x=u->y=0;
 
 4. ### **Ficheros implementados en el programa** 
 
-(bola del ocho, recetario, questionary.)
+
 
 
 
@@ -326,6 +325,273 @@ u->x=u->y=0;
 ***
 
 5. ### **Funciones implementadas en el programa** 
+
+Hemos dedicado este apartado a comentar las funciones principales del programa, que recordemos, se compone de 7 'juegos' o pasatiempos, por lo tanto, explicaremos de forma detallada las funciones implementadas en cada uno de ellos. Hemos intentado que el nombre de las funciones expresara lo mejor posible la acción que estas realizan, aún así, la finalidad de este apartado es el de aclarar al máximo posible la razón o motivo por el cual hemos decidido programar las funciones que tenemos, y como nos han ayudado a intentar realizar un programa lo más profesional posible.
+
+Usaremos la siguiente metodología con cada función:
+
+Insertaremos el cabecero de la función a describir y, posteriormente, explicaremos las funciones con un breve texto situado justo debajo.
+
+  * ##### **Funciones del programa principal**
+
+```
+int ingreso(usuario *iz)
+```
+
+```
+void registro(usuario iz, int io)
+```
+
+Ambas funciones van en conjunto. 
+
+Están compuestas por estructuras en su mayor parte. Su trabajo es el de almacenar(en las estructuras) los nombres de los usuarios que vayan a jugar. Por defecto en el programa se encuentran nuestros nombres(los de los creadores del _Procrastinador 3000_) en usuarios ya creados, pero permite reescribirlos, o escribir en el que viene vacío.
+Esta función almacena los datos del nuevo usuario y contabiliza al lado del nombre de cada juego, las veces que cada usuario ha jugado a este.
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/imagenConsolaFuncion1.PNG)
+
+
+```
+boladelocho()
+```
+
+Función que implementa el 'juego'(programa completo) de _La bola del 8cho_ en el programa principal.
+
+
+```
+combate()
+```
+
+Función que implementa el 'juego'(programa completo) de _Combate_ en el programa principal.
+
+
+```
+cunhado()
+```
+
+Función que implementa el 'juego'(programa completo) de _Cuñado_ en el programa principal.
+
+
+```
+flota()
+```
+
+Función que implementa el 'juego'(programa completo) de _Hundir la flota_ en el programa principal.
+
+
+```
+questionary()
+```
+
+Función que implementa el 'juego'(programa completo) de _Questionary_ en el programa principal.
+
+
+```
+recetario()
+```
+
+Función que implementa el 'juego'(programa completo) de _Recetario_ en el programa principal.
+
+
+```
+busquedatesoro()
+```
+
+Función que implementa el 'juego'(programa completo) de _Búsqueda del tesoro_ en el programa principal.
+
+
+  * ##### **Funciones del programa _Bola del 8cho_**
+
+```
+char mins(char ans)
+```
+
+Únicamente convierte en minúsculas todas las letras encontradas.
+
+
+```
+void futuro()
+```
+
+Permite que el usuario escriba cualquier cosa en modo de pregunta(pero sin signos de interrogación), hasta que encuentre un salto de página. Este dato al ser irrelevante para el resto del programa no se dirige a ninguna variable(podríamos considerarlo como datos inútiles). Después ejecuta el programa(explicado en _Bola del ocho_ apartado [nº.3](https://github.com/aigora/twE105-cafranpa/wiki#programas-que-conforman-el-procrastinador-3000)). Pregunta al usuario si quiere realizar otra pregunta.
+
+Realiza una recursividad si la respuesta es s(si) y después finaliza el programa.
+
+
+```
+void prediccion()
+```
+
+Se encarga de generar un numero aleatorio del 0 al 20 usado para 'responder' a la pregunta del usuario. Almacena en un vector las respuestas, imprime en pantalla la respuesta que pertenece a la posición(determinada en ese momento) elegida aleatoriamente.
+
+
+```
+int lecturafichero(FILE *pf, string *res, int n)
+```
+
+Abre el fichero correspondiente si se puede, y en caso contrario devuelve 'NULL'. Además almacena en cada posición del vector (res[i].string) una respuesta.
+
+
+  * ##### **Funciones del programa _Combate_**
+
+```
+int golpe(int b, int h)
+```
+
+Función que genera un numero aleatorio + bonuses, representa la puntería del combatiente.
+
+
+```
+int danhoyo(int b, int h)
+int danhoel(int b, int h)
+```
+
+Funciones que generan el daño del jugador y del monstruo respectivamente, donde 'yo' se usa para referirse al jugador usuario y 'el' se refiere al oponente(el ordenador).
+
+
+```
+int pcn(int b)
+```
+
+Genera números aleatorios simulando una poción que emplean los 'combatientes' para aumentar sus puntos de defensa y así, tener más posibilidades de vencer al oponente.
+
+
+  * ##### **Funciones del programa _Cuñado_**
+
+```
+int golpe(int b, int h)
+```
+
+Esta función recicla a su vez una función empleada en el programa _Combate_, por tanto, ha sido definida definida anteriormente.
+
+
+  * ##### **Funciones del programa _Hundir la flota_**
+
+```
+void imprime_tablero(char M[9][9])
+```
+
+```
+void imprime_num(int M[9][9])
+```
+
+La función imprime el tablero(matriz) base donde el usuario y el ordenador colocarán sus 'barcos'.
+
+
+```
+void vaciar_tablero(char M[9][9], char p);
+```
+
+```
+void vaciar_num(int M[9][9], int p);
+```
+
+Estas funciones vacían las matrices, y las rellenan con "-" y "0" respectivamente
+
+
+```
+void enemigo_barcos(int M[9][9])
+```
+
+Genera las posiciones de los barcos del ordenador, que se crean de forma aleatoria cada vez que se comienza el juego.
+
+
+```
+void turno_jugador(int m[9][9], char ti[9][9], char t1[9][9], int *u)
+```
+
+```
+void turno_bot(int t0[9][9], int t2[9][9], char t1[9][9], int *u)
+```
+
+```
+void turno(int t[9][9], char ti[9][9], char t1[9][9], int t0[9][9], int t2[9][9])
+```
+
+Estas tres funciones se encargan de los turnos de cada oponente(tanto el jugador usuario, como el ordenador).
+
+
+  * ##### **Funciones del programa _Combate_**
+
+```
+int puntuacion(char actualAns, char correctAns)
+```
+
+La función se encarga de comprobar si la respuesta del usuario a la pregunta realizada es correcta o no, dependiendo de esto, devuelve un valor u otro. Este valor del 'return' sirve para contabilizar los puntos que gana(o no) el jugador.
+
+
+```
+void leefichero_p1_h()
+```
+
+El trabajo de la función es la de leer el fichero que se indique. Dado que el programa _Questionary_ está basado en preguntas almacenadas en ficheros(descritos en el apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#ficheros-implementados-en-el-programa)), el programa está conformado por esta misma función, la cual aparece tantas veces como preguntas hay. La única variación entre ellas es el fichero que abren, cada uno tiene un nombre diferente y característico. 
+
+
+```
+int questHistoria(char *name)
+```
+
+La función recoge la parte del programa encargado de las preguntas de historia, por tanto, se ayuda de las funciones que acaban de ser descritas justo encima en este mismo apartado. Es decir, imprime en pantalla las preguntas, almacena la respuesta que introduce el usuario, y junto a las funciones antes descritas, contabiliza los puntos en base a que la respuesta dada sea(o no) correcta.
+
+
+```
+int questGeografia(char *name)
+```
+
+la función trabaja exactamente igual que la función anterior(int questHistoria(char *name)), con la única diferencia de que esta se encarga de lo relativo a las preguntas de geografía.
+
+
+```
+int questCiencia(char *name)
+```
+
+la función trabaja exactamente igual que la función anterior(int questGeografia(char *name)), con la única diferencia de que esta se encarga de lo relativo a las preguntas de ciencia.
+
+
+```
+int questArte(char *name)
+```
+
+la función trabaja exactamente igual que la función anterior(int questCiencia(char *name)), con la única diferencia de que esta se encarga de lo relativo a las preguntas de arte.
+
+
+  * ##### **Funciones del programa _Recetario para celíacos_**
+
+```
+void fc_s_D_a () 
+```
+
+Antes de explicar la función, se debe aclarar que, en vista del gran número de recetas que aparecen en el programa, tuvimos que referenciar a cada una de ellas con un código que surge del anagrama formado con las opciones escogidas por el usuario(ej. 'c_s_D_a' significa: receta para (c)elíacos, (s)alada, para el (D)esayuno y de todas las de este grupo, es la opción(a)). El código de cada receta viene explicado de forma precisa en los comentarios de código del programa en sí.
+
+Esta función es el 'esqueleto' base de todas las funciones usadas en el programa _Recetario_. Es decir, es una función genérica encargada de imprimir en pantalla el fichero que contiene la receta cuyo código indica.
+
+
+  * ##### **Funciones del programa _Búsqueda del tesoro_**
+
+```
+void enterrar(posicion *tesoro)
+```
+
+La función se encarga de 'enterrar' el tesoro, para ello, obtiene un valor aleatorio para la posición 'x' del tesoro y otra para la posición 'y'.
+
+
+```
+int busqueda(posicion *tesoro, posicion *usuario)
+```
+
+Esta es la función principal del programa, pues permite al usuario empezar a jugar en la posición (0,0), conforme el jugador escribe cuantas posiciones desea desplazarse, va dando información de la posición del jugador con respecto al tesoro y devuelve un numero. Si es cero, es porque ha ganado el juego y en ese caso el jugador recibe la opción de volver a jugar. En caso contrario, la función permite al usuario seguir moviéndose hacia arriba, abajo, y de izquierda a derecha, esto lo consigue gracias a las funciones descritas a continuación.
+
+
+```
+int avancevertical(int n, posicion *usuario)
+```
+
+Permite avanzar en vertical hacia arriba(y++) o hacia abajo(y--). Además advierte al usuario si este se sale del tablero de juego, haciendo que retroceda tantas funciones como este había modificado, de manera que lo deja en la misma posición de antes.
+
+```
+int avancehorizontal(int n, posicion *usuario)
+```
+
+Funciona igual que la función anterior(de avance vertical), pero esta permite avanzar en horizontal.
 
 
 
