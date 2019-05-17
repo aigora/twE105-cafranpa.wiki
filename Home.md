@@ -46,6 +46,8 @@ Como sabéis, el diagrama de flujo explica gráficamente como funciona el progra
 
 3. ### **Programas que conforman el _PROCRASTINADOR 3000_** 
 
+_En este apartado pretendemos comentar los códigos que consideramos más complejos de entender y los que podrían desencadenar más problemas a la hora de ser evaluados por alguien externo que los vea por primera vez_
+
 Como todo programa multifunciones o de juegos variados, el _Procrastinador 3000_ está formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.(Además el programa cuenta con comentarios en el propio código, para que sirvan de aclaración a la hora de revisar el código programado)
 
 Primero de todo, el programa precisa los datos de un usuario(que sera el jugador del juego), para que estos sean almacenados, consta de una estructura(lin. 9-89 [ProcastLyb.c](https://github.com/aigora/twE105-cafranpa/blob/master/procastLyb.c))
@@ -293,9 +295,24 @@ switch(select3)
 
   * ##### **Búsqueda del tesoro**
 
-Este juego....
+Este juego se basa en ir escribiendo coordenadas para buscar el tesoro escondido en un tablero 11x11. 
 
+El tesoro se esconde aleatoriamente gracias a este código:
 
+```
+posicion *res=tesoro;
+srand(time(NULL));
+res->x=rand() % 10+0;
+```
+
+Estas coordenadas, introducidas por el usuario, serán almacenadas en el programa y se encargarán de 'desplazar' la posición del jugador por el tablero:
+
+```
+posicion *t=tesoro,*u=usuario;
+u->x=u->y=0;
+```
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaTesoro1.PNG)
 
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
