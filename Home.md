@@ -65,7 +65,7 @@ Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(
 
   * ##### **Bola del ocho**
 
-_Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki/Home/_edit#ficheros-implementados-en-el-programa) de la wiki).
+_Bola del 8cho_ es el nombre que recibe 1 de los 7 juegos del programa, su objetivo es pedir al usuario que este realice una pregunta, a la cual el programa responderá con una frase escogida totalmente al azar de entre todas las que se encuentran en un fichero(encontraréis los ficheros empleados en el programa en el apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki#ficheros-implementados-en-el-programa) de la wiki).
 
 Para más detalle, dejamos la siguiente captura de pantalla de la salida por consola de _Bola del 8cho_.
 
