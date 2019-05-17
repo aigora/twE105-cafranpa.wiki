@@ -317,9 +317,30 @@ u->x=u->y=0;
 
 4. ### **Ficheros implementados en el programa** 
 
+En esta sección vamos a comentar los ficheros que hemos usado para realizar y completar el programa.
+
+  * ##### **Ficheros en _La bola del 8cho_**
+
+Dado que el programa se basa en respuestas aleatorias otorgadas por el ordenador a modo de respuesta de las preguntas realizadas por el jugador, es preciso disponer de esas preguntas. Con el fin de que estas no supusieran un estorbo en las líneas de código, decidimos meterlas en [este fichero](https://github.com/aigora/twE105-cafranpa/blob/master/bola_del_8.txt). Como podréis observar, en él hay 21 respuestas posibles a las preguntas.
 
 
+  * ##### **Ficheros en _Cuñado_**
 
+Con el mismo objetivo del apartado anterior de no estorbar en las líneas de código con más texto del necesario, la lista de chistes que se podrán escoger, será impresa en pantalla mediante una función que imprime [el fichero](https://github.com/aigora/twE105-cafranpa/blob/master/chistes.txt) en el que se localiza dicha lista. 
+
+El número que se encuentra entre paréntesis al lado de cada fichero es el que debe introducir el usuario para solicitar el chiste determinado.
+
+
+  * ##### **Ficheros en _Questionary_**
+
+Como hemos explicado anteriormente, este programa se basa en hacer preguntas al usuario, a las cuales este deberá responder, y en base a las respuestas, el programa le dará una nota.
+
+En la [carpeta general](https://github.com/aigora/twE105-cafranpa/tree/master/questionary) de este programa se encuentran a su vez, las carpetas donde se guardan cada uno de los ficheros de preguntas de los 4 bloques(en formatos ```.txt``` : [historia](https://github.com/aigora/twE105-cafranpa/tree/master/questionary/historia), [geografía](https://github.com/aigora/twE105-cafranpa/tree/master/questionary/geografia), [ciencia](https://github.com/aigora/twE105-cafranpa/tree/master/questionary/ciencia) y [arte](https://github.com/aigora/twE105-cafranpa/tree/master/questionary/arte).
+
+
+  * ##### **Ficheros en _Recetario_**
+
+Al ser este un programa cuya función es la de enseñar al usuario recetas celíacas, y con objeto de obtener una estética adecuada, resultaba evidente la necesidad de estructurar el texto en ficheros. Así pues, en la [carpeta principal](https://github.com/aigora/twE105-cafranpa/tree/master/recetas) podemos encontrar las subcarpetas de [dulce](https://github.com/aigora/twE105-cafranpa/tree/master/recetas/dulce) y [salado](https://github.com/aigora/twE105-cafranpa/tree/master/recetas/salado). Dentro de ambas carpetas, se encuentran los ficheros de cada receta en archivos ```.txt```. Como se explica en el apartado [nº.5](https://github.com/aigora/twE105-cafranpa/wiki#funciones-implementadas-en-el-programa) de la wiki(sección _Recetario_), los nombres de cada receta están codificados según sus características principales.
 
 
 ***
@@ -592,8 +613,6 @@ int avancehorizontal(int n, posicion *usuario)
 ```
 
 Funciona igual que la función anterior(de avance vertical), pero esta permite avanzar en horizontal.
-
-
 
 
 ***
