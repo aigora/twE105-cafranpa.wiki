@@ -326,7 +326,7 @@ Dado que el programa se basa en respuestas aleatorias otorgadas por el ordenador
 
   * ##### **Ficheros en _Cuñado_**
 
-Con el mismo objetivo del apartado anterior de no estorbar en las líneas de código con más texto del necesario, la lista de chistes que se podrán escoger, será impresa en pantalla mediante una función que imprime [el fichero](https://github.com/aigora/twE105-cafranpa/blob/master/chistes.txt) en el que se localiza dicha lista. 
+Con el mismo objetivo del apartado anterior de no estorbar en las líneas de código con más texto del necesario, la lista de chistes que se podrán escoger, será impresa en pantalla mediante una función que imprime el [fichero](https://github.com/aigora/twE105-cafranpa/blob/master/chistes.txt) en el que se localiza dicha lista. 
 
 El número que se encuentra entre paréntesis al lado de cada fichero es el que debe introducir el usuario para solicitar el chiste determinado.
 
@@ -482,7 +482,7 @@ Genera números aleatorios simulando una poción que emplean los 'combatientes' 
 int golpe(int b, int h)
 ```
 
-Esta función recicla a su vez una función empleada en el programa _Combate_, por tanto, ha sido definida definida anteriormente.
+Esta función recicla a su vez una función empleada en el programa _Combate_, por tanto, ha sido definida anteriormente.
 
 
   * ##### **Funciones del programa _Hundir la flota_**
