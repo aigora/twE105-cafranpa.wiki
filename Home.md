@@ -61,6 +61,8 @@ Con ella, el jugador puede sobrescribir un nuevo 'usuario' y poner ahí su nombr
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/pantallaPrincipalCafranpa.PNG)
 
+Al lado del nombre de cada juego se encuentra un marcador que acumula el número de veces que ese usuario ha jugado al juego en cuestión.
+
 Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(encontraréis los pasos a seguir en el juego en el apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000) de la wiki), dado que el jugador escogerá entre uno de los 7 programas disponibles, hablaremos del código empleado en cada uno de estos a continuación.
 
   * ##### **Bola del ocho**
@@ -200,6 +202,100 @@ x= rand() % 8 + 0;
 y= rand() % 8 + 0;
 }
 ```
+
+  * ##### **Questionary**
+
+El _Questionary_ consiste en una modificación de los juegos de mesa de toda la vida(ej. trivial) pero en versión para ordenador, consta de reglas sencillas. El usuario debe escoger entre 4 categorías, de las cuales, cada una posee 10 preguntas que pondrán a prueba el conocimiento del jugador.
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaQuestionary1.PNG)
+Captura de la imagen que aparece al comenzar el juego.
+
+Cada pregunta acertada acumula un punto en la variable 'contador'.
+
+```
+int puntos=0;
+```
+```
+int contador;
+```
+
+Al finalizar el juego, aparecerá en pantalla la puntuación del usuario junto a una frase descriptiva que el juego le dedica a este, en base a sus nota.
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaQuestionary2.PNG)
+
+Este programa emplea ficheros para imprimir las preguntas en pantalla, y funciones encargadas de comprobar si las respuestas del usuario son correctas(suma 1 punto), o no(no suma ni resta). Estas respuestas se almacenan en la variable siguiente:
+
+```
+char ansUsuario;
+```
+
+Código encargado de comprobar si son (o no) correctas las respuestas dadas.
+```
+if(actualAns == correctAns) //Esto se ejecutara cuando la respuesta otorgada por el usuario sea igual a la respuesta que el programa reconoce como correcta//
+	{
+		printf("\nRespuesta correcta, ganas 1 punto.\n");
+		return 1;
+	}
+	else
+	{
+		printf("\nRespuesta incorrecta, la correcta era la %c.\n", correctAns);
+		return 0;
+	}		
+```
+
+  * ##### **Recetario**
+
+Este programa se basa en un 'libro' de recetas(de ahí su nombre), con el detalle de ser exclusivo para celíacos(sus ingredientes son libres de glúten), el programa da la opción de escoger entre una receta dulce o salada:
+
+```
+printf("Escoge si prefieres una receta dulce(d) o salada(s)\n"); //A continuacion, el usuario teclea 'd' si desea una receta dulce o 's' si la prefiere salada//
+scanf(" %c", &select1); //El usuario elige un menu escribiendo una letra en el teclado//
+switch(select1)
+```
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaRecetario1.PNG)
+
+Después deja escoger si se desea un menu para cada momento del dia:
+
+![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaRecetario2.PNG)
+
+Con el siguiente código:
+
+```
+printf("Por favor, escoge una de las siguientes recetas, escribiendo la letra que aparezca al lado de la que desees\n");
+printf("1.Revoltillo o tortilla(a)\n2.Tostada con crema de cacahuete o almendras y platano(b)\n3.Tortitas saladas caseras de trigo sarraceno o maiz(c)\n");
+scanf(" %c", &select3);
+```
+
+Y por ultimo el programa deja escoger una receta(la cual está guardada en un fichero) de las ofrecidas y la imprime en pantalla:
+
+![](![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaRecetario3.PNG))
+
+```
+switch(select3)
+	{
+		case 'a':
+		  printf("Has escogido: 1.'Revoltillo o tortilla'\n");
+ 	  	  fc_s_D_a (); 
+ 	  	break;
+		case 'b':
+		  printf("Has escogido: 2.'Tostada con crema de cacahuete o almendras y platano'\n");
+		  fc_s_D_b (); 
+		break;
+	 	case 'c':
+	  	  printf("Has escogido: 3.'Tortitas saladas caseras de trigo sarraceno o maiz'\n");
+   	  	  fc_s_D_c (); 
+		break;
+		default:
+		  printf("Esta opcion no es valida\n"); 
+		break;
+```
+
+  * ##### **Búsqueda del tesoro**
+
+Este juego....
+
+
 
 ***
 4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
