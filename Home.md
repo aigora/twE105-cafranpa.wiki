@@ -40,7 +40,7 @@ Diagrama de flujo inicial.
 Diagrama de flujo actual y definitivo.
 
 
-Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado nº.4 de esta wiki.
+Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado [nº.4](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000) de esta wiki.
 
 ***
 
@@ -61,7 +61,7 @@ Con ella, el jugador puede sobrescribir un nuevo 'usuario' y poner ahí su nombr
 
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/pantallaPrincipalCafranpa.PNG)
 
-Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(encontraréis los pasos a seguir en el juego en el punto nº.4 de la wiki), dado que el jugador escogerá entre uno de los 7 programas disponibles, hablaremos del código empleado en cada uno de estos a continuación.
+Una vez realizado este paso, el jugador se encuentra listo para empezar a jugar(encontraréis los pasos a seguir en el juego en el apartado [nº.4] de la wiki), dado que el jugador escogerá entre uno de los 7 programas disponibles, hablaremos del código empleado en cada uno de estos a continuación.
 
   * ##### **Bola del ocho**
 
