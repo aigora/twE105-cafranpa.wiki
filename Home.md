@@ -101,7 +101,7 @@ curas=pcn(curas);
 defensayo=15;
 defensael=18;
 ```
-En estas líneas de código se refleja el valor inicial que se le da a cada variable, es decir el valor de 'daño' que produce cada tipo de 'ataque' al oponente.(las funciones de las que se ayudan están explicadas en el apartado nº.6 de la wiki).
+En estas líneas de código se refleja el valor inicial que se le da a cada variable, es decir el valor de 'daño' que produce cada tipo de 'ataque' al oponente(las funciones de las que se ayudan están explicadas en el apartado nº.6 de la wiki).
 
 ```
 scanf("%i", &n);
