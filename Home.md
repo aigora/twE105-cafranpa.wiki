@@ -315,7 +315,24 @@ u->x=u->y=0;
 ![](https://github.com/aigora/twE105-cafranpa/blob/master/images/CapturaTesoro1.PNG)
 
 ***
-4. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
+
+4. ### **Ficheros implementados en el programa** 
+
+(bola del ocho, recetario, questionary.)
+
+
+
+
+***
+
+5. ### **Funciones implementadas en el programa** 
+
+
+
+
+***
+
+6. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
 
 A pesar de la sencillez del programa, creemos necesaria una guía para que todo usuario jugador pueda disfrutar del juego desde el minuto 0.
 
@@ -325,19 +342,3 @@ El programa comienza preguntando el nombre de usuario con el cual el jugador des
 
 
 ***
-5. ### **Ficheros implementados en el programa** 
-
-(bola del ocho, recetario, questionary.)
-
-
-
-
-
-***
-6. ### **Funciones implementadas en el programa** 
-
-
-
-
-***
-
