@@ -628,9 +628,11 @@ El programa comienza preguntando el nombre de usuario con el cual el jugador des
 
 7. ### **Video de una traza de ejecución del _PROCRASTINADOR 3000_** 
 
-Por si es de vuestro interés, aquí os dejamos un [vídeo](file:///C:/Users/cbest/Downloads/C__Users_cbest_Documents_GitHub_twE105-cafranpa_Procrastinador%203000.exe%2018_05_2019%200_22_51.mp4) de un ejemplo de juego en el que probamos la _Bola del 8cho_ y el _Questionary_
-
-![](file:///C:/Users/cbest/Downloads/C__Users_cbest_Documents_GitHub_twE105-cafranpa_Procrastinador%203000.exe%2018_05_2019%200_22_51.mp4)
+Por si es de vuestro interés, aquí os dejamos un [vídeo](https://drive.google.com/open?id=1QRKAMfhqnmIyAEzqHrTvEtU9NTuoxT34) de un ejemplo de juego en el que probamos la _Bola del 8cho_ y el _Questionary_
 
 
 ***
+
+
+Esperamos que se hayan entendido correctamente todos los temas tratados en la wiki acerca de nuestro trabajo y que disfrutéis del juego.
+
