@@ -625,17 +625,24 @@ Es de vital importancia que se sigan las instrucciones que da el propio programa
 
 Referencia de la sintaxis usada.
 
-  *  **(s/r)** 'selecionar o, reescribir
+  *  **(s/r)** 'seleccionar, o reescribir
 
-  *  **()** 'selecionar o, reescribir
+  *  **(r/s)** 'repetir categoría de juego, o salir'
+
+  *  **(s/n)** 'si, o no'
+
+  *  **(s/cualquier otra tecla)** 'si, quiero repetir; no, quiero salir'
+
+  *  **(o/s)** 'escoger otro programa, o salir'
 
 
 El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse, este debe seleccionar uno de los 4 perfiles disponibles(s), o puedes reescribir uno nuevo con tu nombre(r) . Una vez realizado este paso, empezamos a jugar.
 
 A continuación, el programa pregunta a cual de los 7 juegos desea acceder el usuario, basta con teclear el número de juego deseado y entonces el programa accede a este.
 
+Como nuestra intención es que el usuario disfrute al máximo, decidimos poner las instrucciones de cada juego en la propia consola de este, por tanto, una vez dentro de cada juego, estos son bastante explícitos con sus instrucciones propias.
 
-
+Esperamos que estas breves instrucciones y el vídeo de la traza de ejecución [apartado nº.7](https://drive.google.com/open?id=1QRKAMfhqnmIyAEzqHrTvEtU9NTuoxT34) sirvan de toda la ayuda que necesitéis para pasarlo bien con nuestro _Procrastinador 3000_
 
 
 ***
@@ -644,9 +651,11 @@ A continuación, el programa pregunta a cual de los 7 juegos desea acceder el us
 
 Por si es de vuestro interés, aquí os dejamos un [vídeo](https://drive.google.com/open?id=1QRKAMfhqnmIyAEzqHrTvEtU9NTuoxT34) de un ejemplo de juego en el que probamos la _Bola del 8cho_ y el _Questionary_
 
-[video prueba](https://github.com/aigora/twE105-cafranpa/blob/master/trazaEjecucion/C__Users_cbest_Documents_GitHub_twE105-cafranpa_Procrastinador%203000.exe%2018_05_2019%200_22_51.mp4)
+
 ***
 
 
 Esperamos que se hayan entendido correctamente todos los temas tratados en la wiki acerca de nuestro trabajo y que disfrutéis del juego.
+
+Gracias por visitar nuestro _**Procrastinador 3000**_.
 
