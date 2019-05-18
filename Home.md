@@ -657,5 +657,5 @@ Por si es de vuestro interés, aquí os dejamos un [vídeo](https://drive.google
 
 Esperamos que se hayan entendido correctamente todos los temas tratados en la wiki acerca de nuestro trabajo y que disfrutéis del juego.
 
-Gracias por visitar nuestro _**Procrastinador 3000**_.
+Gracias por visitar nuestro _**Procrastinador 3000**_ .
 
