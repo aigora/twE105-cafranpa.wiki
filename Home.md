@@ -642,7 +642,7 @@ A continuación, el programa pregunta a cual de los 7 juegos desea acceder el us
 
 Como nuestra intención es que el usuario disfrute al máximo, decidimos poner las instrucciones de cada juego en la propia consola de este, por tanto, una vez dentro de cada juego, estos son bastante explícitos con sus instrucciones propias.
 
-Esperamos que estas breves instrucciones y el vídeo de la traza de ejecución [apartado nº.7](https://drive.google.com/open?id=1QRKAMfhqnmIyAEzqHrTvEtU9NTuoxT34) sirvan de toda la ayuda que necesitéis para pasarlo bien con nuestro _Procrastinador 3000_
+Esperamos que estas breves instrucciones y el [vídeo](https://drive.google.com/open?id=1QRKAMfhqnmIyAEzqHrTvEtU9NTuoxT34) de la traza de ejecución (apartado nº.7) sirvan de toda la ayuda que necesitéis para pasarlo bien con nuestro _Procrastinador 3000_
 
 
 ***
