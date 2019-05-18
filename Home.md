@@ -1,5 +1,5 @@
 # ¡Bienvenidos a la wiki del 'PROCRASTINADOR 3000' by cafranpa!
-Esta es nuestra wiki, en ella explicaremos la consistencia y desarrollo general de nuestro trabajo y de cada una de sus partes, así como la evolución de nuestros objetivos en el. Para ello, nos ayudaremos tanto de imagenes y comentarios de codigo, como de videos de trazas de ejecucion, con el fin de que todos podamos jugar y pasarlo bien.
+Esta es nuestra wiki, en ella explicaremos la consistencia y desarrollo general de nuestro trabajo y de cada una de sus partes, así como la evolución de nuestros objetivos en el. Para ello, nos ayudaremos tanto de imagenes y comentarios de codigo, como de videos de trazas de ejecución, con el fin de que todos podamos jugar y pasarlo bien.
 
 ***
 
@@ -48,7 +48,7 @@ Como sabéis, el diagrama de flujo explica gráficamente como funciona el progra
 
 _En este apartado pretendemos comentar los códigos que consideramos más complejos de entender y los que podrían desencadenar más problemas a la hora de ser evaluados por alguien externo que los vea por primera vez_
 
-Como todo programa multifunciones o de juegos variados, el _Procrastinador 3000_ está formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.(Además el programa cuenta con comentarios en el propio código, para que sirvan de aclaración a la hora de revisar el código programado)
+Como todo programa multifunciones o de juegos variados, el _Procrastinador 3000_ está formado(como hemos mencionado anteriormente) por 7 atractivos juegos cuyo código de composición describiremos ahora.(Además el programa cuenta con comentarios en el propio código que sirven de aclaración).
 
 Primero de todo, el programa precisa los datos de un usuario(que sera el jugador del juego), para que estos sean almacenados, consta de una estructura(lin. 9-89 [ProcastLyb.c](https://github.com/aigora/twE105-cafranpa/blob/master/procastLyb.c))
 
@@ -619,18 +619,32 @@ Funciona igual que la función anterior(de avance vertical), pero esta permite a
 
 6. ### **Guía para el uso de _PROCRASTINADOR 3000_** 
 
-A pesar de la sencillez del programa, creemos necesaria una guía para que todo usuario jugador pueda disfrutar del juego desde el minuto 0.
+A pesar de la sencillez del programa, creemos necesaria una guía para que todo usuario jugador pueda disfrutar del juego desde el minuto cero.
 
-El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse. A continuación, 
+Es de vital importancia que se sigan las instrucciones que da el propio programa(una vez se está jugando) en la consola de juego.
+
+Referencia de la sintaxis usada.
+
+  *  **(s/r)** 'selecionar o, reescribir
+
+  *  **()** 'selecionar o, reescribir
+
+
+El programa comienza preguntando el nombre de usuario con el cual el jugador desee identificarse, este debe seleccionar uno de los 4 perfiles disponibles(s), o puedes reescribir uno nuevo con tu nombre(r) . Una vez realizado este paso, empezamos a jugar.
+
+A continuación, el programa pregunta a cual de los 7 juegos desea acceder el usuario, basta con teclear el número de juego deseado y entonces el programa accede a este.
+
+
+
 
 
 ***
 
-7. ### **Video de una traza de ejecución del _PROCRASTINADOR 3000_** 
+7. ### **Vídeo de una traza de ejecución del _PROCRASTINADOR 3000_** 
 
 Por si es de vuestro interés, aquí os dejamos un [vídeo](https://drive.google.com/open?id=1QRKAMfhqnmIyAEzqHrTvEtU9NTuoxT34) de un ejemplo de juego en el que probamos la _Bola del 8cho_ y el _Questionary_
 
-
+[video prueba](https://github.com/aigora/twE105-cafranpa/blob/master/trazaEjecucion/C__Users_cbest_Documents_GitHub_twE105-cafranpa_Procrastinador%203000.exe%2018_05_2019%200_22_51.mp4)
 ***
 
 
