@@ -433,7 +433,7 @@ char mins(char ans)
 void futuro()
 ```
 
-Permite que el usuario escriba cualquier cosa en modo de pregunta(se debe omitir el primer signo de interrogación), hasta que encuentre un salto de página. Este dato al ser irrelevante para el resto del programa no se dirige a ninguna variable(podríamos considerarlo como datos inútiles). Después ejecuta el programa(explicado en _Bola del ocho_ apartado [nº.3](https://github.com/aigora/twE105-cafranpa/wiki#programas-que-conforman-el-procrastinador-3000)). Pregunta al usuario si quiere realizar otra pregunta.
+Permite que el usuario escriba cualquier cosa en modo de pregunta(se debe omitir el primer signo de interrogación), hasta que encuentre un salto de página. Este dato al ser irrelevante para el resto del programa, se dirige a una variable, la cual, es inútil de cara al programa(podríamos considerarlo como datos irelevantes). Después ejecuta el programa(explicado en _Bola del ocho_ apartado [nº.3](https://github.com/aigora/twE105-cafranpa/wiki#programas-que-conforman-el-procrastinador-3000)). Pregunta al usuario si quiere realizar otra pregunta.
 
 Realiza una recursividad si la respuesta es s(si) y después finaliza el programa.
 
@@ -449,7 +449,7 @@ Se encarga de generar un numero aleatorio del 0 al 20 usado para 'responder' a l
 int lecturafichero(FILE *pf, string *res, int n)
 ```
 
-Abre el fichero correspondiente si se puede, y en caso contrario devuelve 'NULL'. Además almacena en cada posición del vector (res[i].string) una respuesta.
+Abre el fichero correspondiente si se puede, y en caso contrario devuelve 'NULL'. Además almacena en cada posición del vector (res.string) una respuesta.
 
 
   * ##### **Funciones del programa _Combate_**
@@ -531,7 +531,7 @@ void turno(int t[9][9], char ti[9][9], char t1[9][9], int t0[9][9], int t2[9][9]
 Estas tres funciones se encargan de los turnos de cada oponente(tanto el jugador usuario, como el ordenador).
 
 
-  * ##### **Funciones del programa _Combate_**
+  * ##### **Funciones del programa _Questionary_**
 
 ```
 int puntuacion(char actualAns, char correctAns)
