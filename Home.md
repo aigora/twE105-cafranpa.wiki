@@ -606,13 +606,13 @@ Esta es la función principal del programa, pues permite al usuario empezar a ju
 int avancevertical(int n, posicion *usuario)
 ```
 
-Permite avanzar en vertical hacia arriba(y++) o hacia abajo(y--). Además advierte al usuario si este se sale del tablero de juego, haciendo que retroceda tantas funciones como este había modificado, de manera que lo deja en la misma posición de antes.
+Permite avanzar en vertical hacia arriba o hacia abajo 'n' unidades. Además advierte al usuario si este se sale del tablero de juego, haciendo que retroceda tantas funciones como este había modificado, de manera que lo deja en la misma posición de antes.
 
 ```
 int avancehorizontal(int n, posicion *usuario)
 ```
 
-Funciona igual que la función anterior(de avance vertical), pero esta permite avanzar en horizontal.
+Funciona igual que la función anterior(de avance vertical), pero esta permite avanzar en horizontal modificando la 'x'.
 
 
 ***
