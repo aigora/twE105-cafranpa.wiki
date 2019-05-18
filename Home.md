@@ -321,7 +321,7 @@ En esta sección vamos a comentar los ficheros que hemos usado para realizar y c
 
   * ##### **Ficheros en _La bola del 8cho_**
 
-Dado que el programa se basa en respuestas aleatorias otorgadas por el ordenador a modo de respuesta de las preguntas realizadas por el jugador, es preciso disponer de esas preguntas. Con el fin de que estas no supusieran un estorbo en las líneas de código, decidimos meterlas en [este fichero](https://github.com/aigora/twE105-cafranpa/blob/master/bola_del_8.txt). Como podréis observar, en él hay 21 respuestas posibles a las preguntas.
+Dado que el programa se basa en mensajes aleatorias otorgadas por el ordenador a modo de respuesta a las preguntas realizadas por el jugador, es preciso disponer de esas respuestas. Con el fin de que estas no supusieran un estorbo en las líneas de código, decidimos meterlas en [este fichero](https://github.com/aigora/twE105-cafranpa/blob/master/bola_del_8.txt). Como podréis observar, en él hay 21 frases posibles que sirven a modo de respuesta.
 
 
   * ##### **Ficheros en _Cuñado_**
@@ -433,7 +433,7 @@ char mins(char ans)
 void futuro()
 ```
 
-Permite que el usuario escriba cualquier cosa en modo de pregunta(pero sin signos de interrogación), hasta que encuentre un salto de página. Este dato al ser irrelevante para el resto del programa no se dirige a ninguna variable(podríamos considerarlo como datos inútiles). Después ejecuta el programa(explicado en _Bola del ocho_ apartado [nº.3](https://github.com/aigora/twE105-cafranpa/wiki#programas-que-conforman-el-procrastinador-3000)). Pregunta al usuario si quiere realizar otra pregunta.
+Permite que el usuario escriba cualquier cosa en modo de pregunta(se debe omitir el primer signo de interrogación), hasta que encuentre un salto de página. Este dato al ser irrelevante para el resto del programa no se dirige a ninguna variable(podríamos considerarlo como datos inútiles). Después ejecuta el programa(explicado en _Bola del ocho_ apartado [nº.3](https://github.com/aigora/twE105-cafranpa/wiki#programas-que-conforman-el-procrastinador-3000)). Pregunta al usuario si quiere realizar otra pregunta.
 
 Realiza una recursividad si la respuesta es s(si) y después finaliza el programa.
 
