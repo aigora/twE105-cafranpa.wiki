@@ -39,7 +39,6 @@ Diagrama de flujo inicial.
 
 Diagrama de flujo actual y definitivo.
 
-
 Como sabéis, el diagrama de flujo explica gráficamente como funciona el programa, aún así, vamos a haceros una breve guía para que podáis usarlo a la perfección, la encontraréis en el apartado [nº.6](https://github.com/aigora/twE105-cafranpa/wiki#gu%C3%ADa-para-el-uso-de-procrastinador-3000) de esta wiki.
 
 ***
